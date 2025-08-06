@@ -1,0 +1,9 @@
+#target elf64
+#system linux
+#use 64
+
+$c mychar 'c'
+
+%write("Hello world from enochian!")
+
+#exit 10
